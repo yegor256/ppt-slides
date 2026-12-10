@@ -822,7 +822,7 @@
 \newcommand\pptPunch[1]{%
   \ifdefined\ppt@template%
     \begin{textblock}{16}[0.5,0.5](8,8)\leavevmode\color{.}%
-      \centering #1%
+      \centering #1\par\kern0pt%
     \end{textblock}%
   \else%
     \PackageError{ppt-slides}{The \string\pptPunch\space command

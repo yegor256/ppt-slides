@@ -2,11 +2,11 @@ This is a generated file for the l3build validation system.
 Don't change this file in any respect.
 > \box...=
 \vbox(0.0+0.0)x0.0
-.\vbox(0.0+0.0)x0.0, glue set - 261.46497fil
-..\glue 244.61697
-..\hbox(16.656+0.19199)x0.0, glue set - 1084.04984fil
+.\vbox(0.0+0.0)x0.0, glue set - 261.36897fil
+..\glue 244.52098
+..\hbox(16.84799+0.0)x0.0, glue set - 1084.04984fil
 ...\glue -72.26999
-...\vbox(16.656+0.19199)x1156.31982
+...\vbox(16.84799+0.0)x1156.31982
 ....\hbox(16.656+0.19199)x1156.31982, glue set 553.46391fil
 .....\glue(\leftskip) 0.0 plus 1.0fil
 .....\hbox(0.0+0.0)x0.0
@@ -15,6 +15,7 @@ Don't change this file in any respect.
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0
 .....\glue(\rightskip) 0.0 plus 1.0fil
+....\kern 0.0
 ...\glue 0.0 plus 1.0fil minus 1.0fil
 ..\glue 0.0 plus 1.0fil minus 1.0fil
 ! OK.

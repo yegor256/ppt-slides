@@ -2,11 +2,11 @@ This is a generated file for the l3build validation system.
 Don't change this file in any respect.
 > \box...=
 \vbox(0.0+0.0)x0.0, direction TLT
-.\vbox(0.0+0.0)x0.0, glue set - 261.46497fil, direction TLT
-..\glue 244.61697
-..\hbox(16.656+0.192)x0.0, glue set - 1084.0498fil, direction TLT
+.\vbox(0.0+0.0)x0.0, glue set - 261.36899fil, direction TLT
+..\glue 244.52098
+..\hbox(16.848+0.0)x0.0, glue set - 1084.0498fil, direction TLT
 ...\glue -72.26999
-...\vbox(16.656+0.192)x1156.31982, direction TLT
+...\vbox(16.848+0.0)x1156.31982, direction TLT
 ....\hbox(16.656+0.192)x1156.31982, glue set 553.46393fil, direction TLT
 .....\glue(\leftskip) 0.0 plus 1.0fil
 .....\localpar
@@ -24,6 +24,7 @@ Don't change this file in any respect.
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0
 .....\glue(\rightskip) 0.0 plus 1.0fil
+....\kern0.0
 ...\glue 0.0 plus 1.0fil minus 1.0fil
 ..\glue 0.0 plus 1.0fil minus 1.0fil
 ! OK.
