@@ -87,7 +87,7 @@ Overfull \vbox (92.57343pt too high) has occurred while \output is active
 .\glue(\lineskip) 1.0
 .\hbox(483.06094+1.0)x722.70001, glue set 179.675fil
 ..\hbox(0.0+0.0)x0.0
-..\special{color push gray 0.5}
+..\special{color push rgb 0.75294 0.73724 0.7098}
 ..\hbox(483.06094+1.0)x363.35
 ...\hbox(483.06094+1.0)x363.35
 ....\hbox(484.06094+0.0)x363.35, shifted 1.0

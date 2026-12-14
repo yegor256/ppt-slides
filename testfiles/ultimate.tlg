@@ -93,7 +93,7 @@ Overfull \vbox (92.29437pt too high) has occurred while \output is active
 .\glue(\lineskip) 1.0
 .\hbox(483.06096+1.0)x722.70001, glue set 179.675fil
 ..\hbox(0.0+0.0)x0.0
-..\pdfcolorstack 0 push {0.5 g 0.5 G}
+..\pdfcolorstack 0 push {0.75294 0.73724 0.7098 rg 0.75294 0.73724 0.7098 RG}
 ..\hbox(483.06096+1.0)x363.35
 ...\hbox(483.06096+1.0)x363.35
 ....\hbox(484.06096+0.0)x363.35, shifted 1.0
