@@ -110,7 +110,7 @@ Overfull \vbox (92.57344pt too high) has occurred while \output is active
 ...\localleftbox=null
 ...\localrightbox=null
 ..\hbox(0.0+0.0)x0.0, direction TLT
-..\pdfcolorstack 0 push {0.5 g 0.5 G}
+..\pdfcolorstack 0 push {0.75294 0.73724 0.7098 rg 0.75294 0.73724 0.7098 RG}
 ..\hbox(483.06096+1.0)x363.35, direction TLT
 ...\hbox(483.06096+1.0)x363.35, direction TLT
 ....\hbox(484.06096+0.0)x363.35, shifted 1.0, direction TLT
