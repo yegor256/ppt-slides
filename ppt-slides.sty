@@ -31,7 +31,7 @@
 
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{ppt-slides}
-[2026-12-10 12.50.30 Slide Decks a la PowerPoint]
+[2026-12-14 06.38.35 Slide Decks a la PowerPoint]
 
 
 
@@ -102,6 +102,7 @@
   \IfFileExists{\ppt@directory ppt-schemes/ppt-\ppt@scheme.tex}
     {\input{\ppt@directory ppt-schemes/ppt-\ppt@scheme.tex}}
     {\input{\ppt@scheme}}
+  \@ifundefinedcolor{grey}{}{\colorlet{gray}{grey}}
 \else
   \message{^^Jppt: No color scheme is loaded, because
     the 'scheme' option is not specified}
